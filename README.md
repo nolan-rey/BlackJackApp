@@ -1,4 +1,4 @@
-# blackjack_strategie
+# BlackJackApp
 
 A new Flutter project.
 
